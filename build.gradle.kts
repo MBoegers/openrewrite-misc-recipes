@@ -88,7 +88,7 @@ publishing {
             }
 
             pom {
-                name.set("MBoegie OpenRewrite Misc reci[es")
+                name.set("MBoegie OpenRewrite Misc recipes")
                 description.set(project.description)
                 url.set("https://github.com/MBoegers/openrewrite-misc-recipes")
                 inceptionYear.set("2026")
