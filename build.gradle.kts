@@ -12,12 +12,11 @@ plugins {
     id("org.openrewrite.build.recipe-repositories") version "latest.release"
 }
 
-// Set as appropriate for your organization
-group = "com.yourorg"
-description = "Rewrite recipes."
+group = "dev.mboegie.openrewrite.recipes"
+description = "OpenRewrite recipes used for various purposes by Merlin Bögershausen"
 
 recipeDependencies {
-    parserClasspath("org.jspecify:jspecify:1.0.0")
+
 }
 
 dependencies {
@@ -54,12 +53,6 @@ dependencies {
 
     // Need to have a slf4j binding to see any output enabled from the parser.
     runtimeOnly("ch.qos.logback:logback-classic:1.5.+")
-
-    // Our recipe converts Guava's `Lists` type
-    testRuntimeOnly("com.google.guava:guava:latest.release")
-    testRuntimeOnly("org.apache.commons:commons-lang3:latest.release")
-    testRuntimeOnly("org.springframework:spring-core:latest.release")
-    testRuntimeOnly("org.springframework:spring-context:latest.release")
 }
 
 signing {
