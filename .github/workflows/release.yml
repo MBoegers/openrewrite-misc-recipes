@@ -51,10 +51,10 @@ jobs:
           java-version: 21
 
       - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@v4
+        uses: gradle/actions/setup-gradle@v5
 
       - name: Validate Gradle wrapper
-        uses: gradle/actions/wrapper-validation@v4
+        uses: gradle/actions/wrapper-validation@v5
 
       - name: Build and Test
         run: ./gradlew ${{ env.GRADLE_SWITCHES }} build test -Pversion=${{ steps.version.outputs.version }}
